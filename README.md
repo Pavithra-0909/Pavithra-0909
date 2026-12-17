@@ -19,7 +19,7 @@ Hello! I'm Pavithra, a Software Developer passionate about building practical an
 - 💼 Currently working as a Software Developer Intern at **PearWave Technologies Ltd.**
 - 🎓 B.Tech in Computer Science and Engineering from **Anurag University**.
 - 🌱 Currently strengthening my skills in **Java Full Stack Development**.
-- 💻 Experienced in React.js, JavaScript, TypeScript and responsive UI development.
+- 💻 Experienced in Responsive UI development.
 - 🎯 Focused on improving problem-solving skills and becoming a strong Full Stack Developer.
 
 ---
