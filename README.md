@@ -1,5 +1,5 @@
 <div align="center">
-# Hey there! 👋 I'm Pavithra Gollapalli
+Hey there! 👋 I'm Pavithra Gollapalli
 
 ### Software Developer | Java Developer 
 
